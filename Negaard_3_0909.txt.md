@@ -1,1 +1,0 @@
-Yesterday, we synced our github repositories and our files in terminal together so when we create things on github it will show up in our files, and vise versa.
